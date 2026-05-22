@@ -1,6 +1,6 @@
 module github.com/zakirullin/files.md
 
-go 1.24
+go 1.24.0
 
 require (
 	github.com/go-telegram-bot-api/telegram-bot-api/v5 v5.5.2-0.20221020003552-4126fa611266
@@ -9,10 +9,10 @@ require (
 	github.com/robfig/cron/v3 v3.0.0
 	github.com/spf13/afero v1.9.5
 	github.com/stretchr/testify v1.8.4
-	golang.org/x/crypto v0.23.0
+	golang.org/x/crypto v0.45.0
 	golang.org/x/exp v0.0.0-20230522175609-2e198f4a06a1
-	golang.org/x/net v0.25.0 // indirect
-	golang.org/x/text v0.16.0
+	golang.org/x/net v0.47.0 // indirect
+	golang.org/x/text v0.31.0
 )
 
 require github.com/rivo/uniseg v0.4.7
